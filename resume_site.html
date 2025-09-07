@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Jadhav - Resume</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #1e3a8a; /* royal blue */
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 3rem;
+      background: rgba(0,0,0,0.2);
+    }
+
+    header nav a {
+      margin: 0 1rem;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    .resume-btn {
+      padding: 0.5rem 1rem;
+      background: white;
+      color: #1e3a8a;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem;
+      flex-wrap: wrap;
+    }
+
+    .profile-pic {
+      max-width: 280px;
+      border-radius: 10px;
+      margin: 1rem;
+    }
+
+    .intro {
+      max-width: 500px;
+      margin: 1rem;
+    }
+
+    .intro h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .intro p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-btn {
+      padding: 0.7rem 1.5rem;
+      background: white;
+      color: #1e3a8a;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 3rem;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .section ul {
+      list-style: none;
+      padding: 0;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .section ul li {
+      margin: 1rem 0;
+      font-size: 1.1rem;
+      background: rgba(0,0,0,0.3);
+      padding: 1rem;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Aditya Jadhav</h2>
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#certs">Certifications</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="resume.pdf" class="resume-btn">Resume</a>
+  </header>
+
+  <main id="about">
+    <img src="IMG_4456.jpg" alt="Profile Photo" class="profile-pic" />
+    <div class="intro">
+      <h1>Hello, I’m Aditya Jadhav.</h1>
+      <p>I am a Bachelor's Computer Science student at Rutgers University.  
+         Passionate about cloud computing/engineering, and building scalable applications.</p>
+      <a href="mailto:adityajadhav5607@gmail.com" class="contact-btn">Contact Me</a>
+    </div>
+  </main>
+
+
+  <section class="section" id="certs">
+    <h2>Certifications</h2>
+    <ul>
+      <li>AWS Certified Cloud Practitioner (CCP)</li>
+    </ul>
+  </section>
+
+
+  <section class="section" id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <strong>Cloud-Native Real Estate Calculator | AWS Amplify, Lambda, DynamoDB, API Gateway, Jenkins (Aug 2025)</strong>
+        <ul>
+          <li>Built a serverless web application for real estate price calculations with a dynamic Amplify frontend and AWS Lambda backend.</li>
+          <li>Integrated DynamoDB for persistent data storage and API Gateway for secure communication.</li>
+          <li>Implemented a CI/CD pipeline with Jenkins to automate testing and deployment for rapid iteration.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Scalable WordPress Deployment | AWS EC2, RDS, S3, CloudFront, ELB, Terraform (Sep 2025)</strong>
+        <ul>
+          <li>Provisioned and managed a scalable WordPress hosting environment on AWS.</li>
+          <li>Automated infrastructure setup with Terraform, including compute (EC2), database (RDS), object storage (S3), and content delivery (CloudFront).</li>
+          <li>Enhanced reliability and performance with Elastic Load Balancing and network optimization.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Portfolio Website with IaC | AWS S3, CloudFront, Terraform (Sep 2025)</strong>
+        <ul>
+          <li>Developed and deployed a static website using AWS S3 and CloudFront for secure, high-performance delivery.</li>
+          <li>Automated provisioning of all resources via Terraform, ensuring reproducibility and scalability.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">
+      📧 <a href="mailto:adityajadhav5607@gmail.com" style="color:white;">adityajadhav5607@gmail.com</a>  
+      <br>
+      🔗 <a href="https://www.linkedin.com/in/aditya-jadhav-68190a254/" style="color:white;">LinkedIn</a> | 
+      <a href="https://github.com/adityajadhav5607-arch" style="color:white;">GitHub</a>
+    </p>
+  </section>
+</body>
+</html>
